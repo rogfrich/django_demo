@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Index</title>
+</head>
+
+<body>
+    <h1>Here is an image served from the filesystem</h1>
+    <img src=" {% static 'picdemo/dragon.jpg' %}" width="300" height="400">
+    <p>If this worked, there should be a picture of a dragon here.</p>
+    <p>The relevant Django documentation is <a
+            href="https://docs.djangoproject.com/en/5.2/howto/static-files/" target="_blank">here</a>.</p>
+
+</body>
+
+</html>
